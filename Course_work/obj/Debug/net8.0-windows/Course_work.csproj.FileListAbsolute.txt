@@ -1,0 +1,17 @@
+C:\Users\Anton\source\repos\Course_work\Course_work\bin\Debug\net8.0-windows\Course_work.exe
+C:\Users\Anton\source\repos\Course_work\Course_work\bin\Debug\net8.0-windows\Course_work.deps.json
+C:\Users\Anton\source\repos\Course_work\Course_work\bin\Debug\net8.0-windows\Course_work.runtimeconfig.json
+C:\Users\Anton\source\repos\Course_work\Course_work\bin\Debug\net8.0-windows\Course_work.dll
+C:\Users\Anton\source\repos\Course_work\Course_work\bin\Debug\net8.0-windows\Course_work.pdb
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.csproj.GenerateResource.cache
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.AssemblyInfoInputs.cache
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.AssemblyInfo.cs
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.csproj.CoreCompileInputs.cache
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.dll
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\refint\Course_work.dll
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.pdb
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.genruntimeconfig.cache
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\ref\Course_work.dll
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.Properties.Resources.resources
+C:\Users\Anton\source\repos\Course_work\Course_work\obj\Debug\net8.0-windows\Course_work.Form1.resources
